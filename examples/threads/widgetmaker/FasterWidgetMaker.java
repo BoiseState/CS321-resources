@@ -26,6 +26,7 @@ public class FasterWidgetMaker extends Thread
 		this.threadNum = threadNum;
 		this.startIndex = startIndex;
 		this.count = count;
+		System.out.println("Thread# " + threadNum + " startIndex = " + (startIndex+1) + " count = " + count);
 	}
 
 	/**

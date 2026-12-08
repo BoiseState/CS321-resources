@@ -85,7 +85,7 @@ public class MergeSort
 
 	/**
 	 * Merge subArray list[start..midIndex] with list[midIndex+1...end] to
-	 * create tje final sorted array.
+	 * create the final sorted array.
 	 * 
 	 * @param list
 	 * @param start
